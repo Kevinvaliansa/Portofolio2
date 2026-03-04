@@ -1,0 +1,163 @@
+/* =========================================
+   RESPONSIVE — Mobile-first breakpoints
+   ========================================= */
+
+/* --- Tablet (max 1024px) --- */
+@media (max-width: 1024px) {
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+  }
+
+  .about__visual {
+    order: -1;
+  }
+
+  .about__placeholder {
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-card--featured {
+    grid-row: auto;
+  }
+
+  .contact__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+  }
+
+  .footer__top {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+}
+
+/* --- Tablet small (max 768px) --- */
+@media (max-width: 768px) {
+  :root {
+    --container-pad: var(--space-5);
+  }
+
+  .section {
+    padding-block: var(--space-16);
+  }
+
+  /* Navbar */
+  .navbar__links {
+    display: none;
+  }
+
+  .navbar__actions .btn--primary {
+    display: none;
+  }
+
+  .navbar__hamburger {
+    display: flex;
+  }
+
+  /* Hero */
+  .hero {
+    padding-top: var(--space-24);
+    padding-bottom: var(--space-16);
+    min-height: auto;
+  }
+
+  .hero__cta {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero__cta .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__stats {
+    gap: var(--space-6);
+  }
+
+  .hero__scroll-hint {
+    display: none;
+  }
+
+  /* Services */
+  .services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Portfolio */
+  .portfolio__grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Contact form */
+  .contact__form-wrap {
+    padding: var(--space-6);
+  }
+
+  /* Footer */
+  .footer__nav {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+}
+
+/* --- Mobile (max 480px) --- */
+@media (max-width: 480px) {
+  .hero__headline {
+    font-size: var(--text-4xl);
+  }
+
+  .hero__stats {
+    flex-wrap: wrap;
+    gap: var(--space-4);
+  }
+
+  .stat__divider {
+    display: none;
+  }
+
+  .services__grid {
+    gap: var(--space-4);
+  }
+
+  .service-card {
+    padding: var(--space-6);
+  }
+
+  .footer__nav {
+    grid-template-columns: 1fr;
+  }
+
+  .footer__top {
+    padding-bottom: var(--space-8);
+    margin-bottom: var(--space-6);
+  }
+}
+
+/* --- Large screens (min 1400px) --- */
+@media (min-width: 1400px) {
+  :root {
+    --container-max: 1320px;
+  }
+}
+
+/* --- Print --- */
+@media print {
+  .navbar,
+  .hero__bg,
+  .hero__scroll-hint,
+  #theme-toggle {
+    display: none !important;
+  }
+}
